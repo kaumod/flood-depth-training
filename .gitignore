@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Models (large files — store on Drive or S3)
+colab_training/models/*.pth
+colab_training/models/*.pt
+!colab_training/models/.gitkeep
+
+# Datasets (upload via Colab)
+flood_dataset/
+data/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Environment
+.env
+venv/
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db
